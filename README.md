@@ -17,7 +17,7 @@ Based in Chiang Mai, Thailand, working remotely with clients in Europe. Dutch co
 | [TuneCraft](https://tunecraft.music) | Your own music taste layer on top of YouTube: your play counts, your genre and mood tags, Last.fm and ListenBrainz | Vue 3, Firebase Auth, Neon Postgres |
 | [TestSwap](https://testswap.dev) | Indie developers test each other's apps and earn credits | Vue 3, TypeScript, Firebase Auth, Postgres |
 | [StatPilot](https://statpilot.mom) | Every GA4 property in one mobile-first dashboard | Vue 3, TypeScript, Google OAuth, GA4 APIs |
-| [HappyRoam](https://happyroam.travel) | Thailand travel app: visa wizard, visa countdown and travel guides | Vue 3, TypeScript, Neon Postgres |
+| [HappyRoam](https://happyroam.dizid.com) | Thailand travel app: visa wizard, visa countdown and travel guides | Vue 3, TypeScript, Neon Postgres |
 
 ## Stack
 TypeScript · Vue 3 · React / Next.js · Node.js · PostgreSQL (Neon, Supabase) · Firebase · Stripe · Netlify · OpenAI, Anthropic, Gemini and xAI APIs · Claude Code
